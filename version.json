@@ -1,7 +1,7 @@
 {
- "version": "1.8.1",
+ "version": "1.9.0",
  "url": "https://ualsrp203.github.io/centro-operaciones/descargas/CrewCareer-Setup.exe",
- "notas": "Versión 1.8.1",
- "sha256": "046cb5e29a94c82ada18e8023643e215fc068a6bf9769f7eee2076b3b3f8f968",
- "minima": "1.0.0"
+ "notas": "Version 1.9.0: keeping Crew Career up to date is now required, and the new Alisio Simworks look.",
+ "sha256": "31a6752fff37d3b7d8e7b77c779f88f51b27e7ff83abc9f7202ac66815668227",
+ "minima": "1.9.0"
 }
