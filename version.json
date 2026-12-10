@@ -1,7 +1,7 @@
 {
- "version": "1.9.0",
+ "version": "1.10.0",
  "url": "https://ualsrp203.github.io/centro-operaciones/descargas/CrewCareer-Setup.exe",
- "notas": "Version 1.9.0: keeping Crew Career up to date is now required, and the new Alisio Simworks look.",
- "sha256": "31a6752fff37d3b7d8e7b77c779f88f51b27e7ff83abc9f7202ac66815668227",
- "minima": "1.9.0"
+ "notas": "Version 1.10.0: one career across MSFS 2020 and 2024 (Premium), A400M, C-130 and fighters now work with SimBrief, and Settings no longer opens blank.",
+ "sha256": "3b3d2b4cc40efc2df288157965efd74500f3b60dacf3da40373816f230da0a8a",
+ "minima": "1.10.0"
 }
