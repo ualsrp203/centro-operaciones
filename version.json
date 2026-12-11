@@ -1,7 +1,7 @@
 {
- "version": "1.11.1",
+ "version": "1.11.2",
  "url": "https://ualsrp203.github.io/centro-operaciones/descargas/CrewCareer-Setup.exe",
- "notas": "Version 1.11.1: a What's new window the first time you open each version, NEW labels on the latest screens and a What's new strip on the Home screen.",
- "sha256": "f087add709d04e5c7b84d1ec65f4e9abfe7c2cc78015e3de3672eff47dbeeb20",
- "minima": "1.11.1"
+ "notas": "Version 1.11.2: fixes new careers being left with no flights or missions on some PCs.",
+ "sha256": "c74a1c4999e9e772a32a12f6cf3f5762639954856e4ab6b80677ff402e63c6c1",
+ "minima": "1.11.2"
 }
