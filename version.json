@@ -1,7 +1,7 @@
 {
- "version": "1.10.0",
+ "version": "1.11.0",
  "url": "https://ualsrp203.github.io/centro-operaciones/descargas/CrewCareer-Setup.exe",
- "notas": "Version 1.10.0: one career across MSFS 2020 and 2024 (Premium), A400M, C-130 and fighters now work with SimBrief, and Settings no longer opens blank.",
- "sha256": "3b3d2b4cc40efc2df288157965efd74500f3b60dacf3da40373816f230da0a8a",
- "minima": "1.10.0"
+ "notas": "Version 1.11.0: a flight journal with maps and replays, Kings of the runway with crowns per runway, personal records, monthly challenges, and monthly and yearly summaries to share.",
+ "sha256": "8bae42d1a52cccbb923160d98a5d7cc3bd11055dc717a361b3f3e680d890f099",
+ "minima": "1.11.0"
 }
